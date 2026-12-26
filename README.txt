@@ -1,0 +1,1 @@
+Chat T.A.P demo. Extract into repository root, including hidden .github folder. GitHub Actions builds APK. Not connected to AI.
